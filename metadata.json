@@ -1,0 +1,8 @@
+{
+  "name": "JunkFlow OS",
+  "description": "A complete SaaS platform for Junk Removal businesses, featuring a public booking site and internal CRM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
